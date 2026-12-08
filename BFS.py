@@ -33,5 +33,5 @@ bit_vector = {'S':0, 'A':0, 'B':0, 'C':0, 'D':0, 'G':0}
 
 bfs(graph, 'S', bit_vector)
                 
-            
+//S -> A -> G -> B -> C -> D ->           
         
